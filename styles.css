@@ -2289,7 +2289,7 @@ h1,
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 0 2px;
+  padding: 0;
 }
 .footer-credit a:hover {
   color: var(--ivory);
@@ -2312,3 +2312,21 @@ h1,
     overflow-wrap: break-word;
   }
 }
+
+/* r3: Dolencias mega menu, all 22 conditions in 3 grouped columns */
+.nav-dropdown-menu.mega {
+  min-width: 0;
+  width: 760px;
+  max-width: calc(100vw - 48px);
+  left: 50%;
+  transform: translateX(-50%);
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px 16px;
+  padding: 16px;
+}
+.nav-dropdown-menu.mega .nav-col { display: flex; flex-direction: column; gap: 0; }
+.nav-dropdown-menu.mega .nav-col-label {
+  font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--forest); padding: 6px 12px 8px; border-bottom: 1px solid var(--limestone); margin-bottom: 4px;
+}
+.nav-dropdown-menu.mega a { padding: 6px 12px; justify-content: flex-start; text-align: left; }
