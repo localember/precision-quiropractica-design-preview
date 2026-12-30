@@ -52,6 +52,15 @@
             <a href="../wellness-care/">Bienestar natural</a>
           </div>
         </div>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-haspopup="true">Tu visita <span aria-hidden="true">▾</span></button>
+          <div class="nav-dropdown-menu">
+            <a href="../first-visit/">Primera visita (70 €)</a>
+            <a href="../second-visit/">Segunda visita</a>
+            <a href="../follow-up-visit/">Visitas de seguimiento</a>
+            <a href="../special/">Oferta pacientes nuevos</a>
+          </div>
+        </div>
         <a href="../who-we-are/">Quiropráctico</a>
         <a href="../quiropractico-oliva/">Oliva</a>
         <a href="../contact-us/">Contacto</a>
@@ -66,7 +75,11 @@
     <div class="mobile-drawer" id="mobileDrawer">
       <a href="../">Inicio</a>
       <a href="../gonstead-system/">Método Gonstead (5 Componentes)</a>
-      <a href="../first-visit/">Primera Visita (70 €)</a>
+      <div class="drawer-group-label">Tu visita</div>
+      <a href="../first-visit/" class="drawer-sub">Primera Visita (70 €)</a>
+      <a href="../second-visit/" class="drawer-sub">Segunda Visita</a>
+      <a href="../follow-up-visit/" class="drawer-sub">Visitas de Seguimiento</a>
+      <a href="../special/" class="drawer-sub">Oferta Pacientes Nuevos</a>
       <a href="../back-pain/">Dolor de Espalda</a>
       <a href="../sciatica/">Ciática y Discos</a>
       <a href="../who-we-are/">Quiropráctico Gohar</a>
@@ -152,7 +165,7 @@
         <div class="footer-brand">
           <img src="../assets/logo-wordmark-light.png" alt="Precisión Quiropráctica" style="height:36px;width:auto;">
           <p>Quiropráctica de precisión basada en la Técnica Gonstead en Playa de Gandía y Oliva, Valencia.</p>
-          <img src="../assets/white-trusted-badge.webp" alt="Quiropráctico Gonstead mejor valorado" class="footer-trusted">
+          <img src="../assets/white-trusted-badge.webp" alt="Top Rated Gonstead Chiropractor" class="footer-trusted">
         </div>
 
         <div class="footer-col">
@@ -171,10 +184,20 @@
         <div class="footer-col">
           <h3>Consultas y Horarios</h3>
           <ul>
-            <li><a href="../contact-us/"><strong>Playa de Gandía:</strong> Carrer Armada Espanyola, 2, 46730</a></li>
-            <li>L y X: 10:00 a 13:00 | M y J: 17:00 a 20:00</li>
-            <li><a href="../quiropractico-oliva/"><strong>Oliva:</strong> Pg. de Gregori Maians, 36, 46780</a></li>
-            <li>M y S: 10:00 a 13:00 | X: 17:00 a 20:00</li>
+            <li class="footer-loc-item">
+              <a href="../contact-us/" class="footer-loc-link"><strong>Playa de Gandía</strong>Carrer Armada Espanyola, 2, 46730 Gandía</a>
+              <div class="footer-hours-lines">
+                <span>Lunes y miércoles: 10:00 a 13:00</span>
+                <span>Martes y jueves: 17:00 a 20:00</span>
+              </div>
+            </li>
+            <li class="footer-loc-item">
+              <a href="../quiropractico-oliva/" class="footer-loc-link"><strong>Oliva</strong>Pg. de Gregori Maians, 36, 46780 Oliva</a>
+              <div class="footer-hours-lines">
+                <span>Martes y sábado: 10:00 a 13:00</span>
+                <span>Miércoles: 17:00 a 20:00</span>
+              </div>
+            </li>
             <li><a href="../office-tour/">Galería de las consultas</a></li>
           </ul>
         </div>
@@ -202,7 +225,7 @@
 
       <div class="footer-bottom">
         <span>© 2026 Precisión Quiropráctica. Gandía y Oliva, Valencia.</span>
-        <span class="concept-credit">Concepto por Local Ember</span>
+        <span class="footer-credit">Copyright © 2026 <a href="https://www.growgonstead.com/" target="_blank" rel="noopener">Grow Gonstead</a>. All Rights Reserved.</span>
       </div>
     </div>
   </footer>
@@ -221,6 +244,13 @@
       btn.addEventListener("click", function () {
         var open = drawer.classList.toggle("open");
         btn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      document.addEventListener("keydown", function (e) {
+        if ((e.key === "Escape" || e.key === "Esc") && drawer.classList.contains("open")) {
+          drawer.classList.remove("open");
+          btn.setAttribute("aria-expanded", "false");
+          btn.focus();
+        }
       });
     })();
   </script>

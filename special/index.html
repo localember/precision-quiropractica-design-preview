@@ -52,6 +52,15 @@
             <a href="../wellness-care/">Bienestar natural</a>
           </div>
         </div>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-haspopup="true">Tu visita <span aria-hidden="true">▾</span></button>
+          <div class="nav-dropdown-menu">
+            <a href="../first-visit/">Primera visita (70 €)</a>
+            <a href="../second-visit/">Segunda visita</a>
+            <a href="../follow-up-visit/">Visitas de seguimiento</a>
+            <a href="../special/">Oferta pacientes nuevos</a>
+          </div>
+        </div>
         <a href="../who-we-are/">Quiropráctico</a>
         <a href="../quiropractico-oliva/">Oliva</a>
         <a href="../contact-us/">Contacto</a>
@@ -66,7 +75,11 @@
     <div class="mobile-drawer" id="mobileDrawer">
       <a href="../">Inicio</a>
       <a href="../gonstead-system/">Método Gonstead (5 Componentes)</a>
-      <a href="../first-visit/">Primera Visita (70 €)</a>
+      <div class="drawer-group-label">Tu visita</div>
+      <a href="../first-visit/" class="drawer-sub">Primera Visita (70 €)</a>
+      <a href="../second-visit/" class="drawer-sub">Segunda Visita</a>
+      <a href="../follow-up-visit/" class="drawer-sub">Visitas de Seguimiento</a>
+      <a href="../special/" class="drawer-sub">Oferta Pacientes Nuevos</a>
       <a href="../back-pain/">Dolor de Espalda</a>
       <a href="../sciatica/">Ciática y Discos</a>
       <a href="../who-we-are/">Quiropráctico Gohar</a>
@@ -83,25 +96,59 @@
         <nav class="breadcrumb" aria-label="Ruta de navegación">
           <a href="../">Inicio</a><span>/</span><span>Oferta Primera Visita</span>
         </nav>
-        <div class="inner-hero-grid">
+        <div class="inner-hero-grid" style="align-items:start;">
           <div>
             <span class="eyebrow eyebrow-light">Especial Pacientes Nuevos</span>
             <h1>Primera Visita Completa: 70 €</h1>
             <p class="lead">Una evaluación rigurosa y sin prisas basada en el método Gonstead para identificar el origen de tus molestias en Playa de Gandía o en Oliva.</p>
+            <ul class="side-list" style="margin:0 0 24px;color:#E6EFEA;">
+              <li><strong style="color:var(--gold-light);">✓</strong><span>Historia de salud completa y escucha detallada de tus síntomas.</span></li>
+              <li><strong style="color:var(--gold-light);">✓</strong><span>Análisis postural y evaluación de la movilidad.</span></li>
+              <li><strong style="color:var(--gold-light);">✓</strong><span>Evaluación específica según los 5 componentes Gonstead (incluyendo Nervoscopio y palpación).</span></li>
+              <li><strong style="color:var(--gold-light);">✓</strong><span>Valoración completa de tu columna vertebral y explicación clara de los siguientes pasos.</span></li>
+            </ul>
             <div class="hero-actions">
               <a href="tel:+34657098100" class="btn btn-gold">Llamar: +34 657 098 100</a>
               <a href="https://wa.me/34657098100" target="_blank" rel="noopener" class="btn btn-outline-light">Pedir Cita por WhatsApp</a>
             </div>
           </div>
-          <div class="side-card" style="color:var(--ink);">
-            <h3>¿Qué incluye tu Primera Visita?</h3>
-            <ul class="side-list" style="margin-bottom:20px;">
-              <li><strong>✓</strong><span>Historia de salud completa y escucha detallada de tus síntomas.</span></li>
-              <li><strong>✓</strong><span>Análisis postural y evaluación de la movilidad.</span></li>
-              <li><strong>✓</strong><span>Evaluación específica según los 5 componentes Gonstead (incluyendo Nervoscope y palpación).</span></li>
-              <li><strong>✓</strong><span>Valoración completa de tu columna vertebral y explicación clara de los siguientes pasos.</span></li>
-            </ul>
-            <a href="../contact-us/" class="btn btn-primary" style="width:100%;">Solicitar Horario Disponible</a>
+          <div class="special-hero-form">
+            <h2>Solicita tu Primera Visita (70 €)</h2>
+            <p class="form-sub">Rellena el formulario y nos pondremos en contacto contigo lo antes posible para confirmar tu cita.</p>
+            <form id="cita-form" action="../special/" method="get" class="form-grid">
+            <div aria-hidden="true" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">
+              <label for="website_url">Website</label>
+              <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off" value="">
+            </div>
+            
+              <div class="form-field">
+                <label for="sp-nombre">Nombre completo</label>
+                <input id="sp-nombre" name="nombre" type="text" required placeholder="Tu nombre y apellidos">
+              </div>
+              <div class="form-field">
+                <label for="sp-telefono">Teléfono o WhatsApp</label>
+                <input id="sp-telefono" name="telefono" type="tel" required placeholder="+34 600 000 000">
+              </div>
+              <div class="form-field">
+                <label for="sp-email">Correo electrónico</label>
+                <input id="sp-email" name="email" type="email" placeholder="tu@correo.es">
+              </div>
+              <div class="form-field">
+                <label for="sp-ubicacion">Ubicación preferida</label>
+                <select id="sp-ubicacion" name="ubicacion">
+                  <option value="Playa de Gandía">Playa de Gandía (Carrer Armada Espanyola, 2)</option>
+                  <option value="Oliva">Oliva (Pg. de Gregori Maians, 36)</option>
+                </select>
+              </div>
+              <div class="form-field full">
+                <label for="sp-mensaje">Mensaje</label>
+                <textarea id="sp-mensaje" name="mensaje" rows="3" placeholder="Cuéntanos brevemente tu motivo de consulta o disponibilidad"></textarea>
+              </div>
+              <div class="form-field full">
+                <button type="submit" class="btn btn-primary" style="width:100%;">Solicitar Primera Visita (70 €)</button>
+              </div>
+            <p id="form-preview-note" hidden style="color:var(--ink-muted);margin:0;">Esta vista previa no envía la solicitud. Para pedir cita, llama o escribe por WhatsApp al +34 657 098 100.</p>
+            </form>
           </div>
         </div>
       </div>
@@ -114,18 +161,26 @@
           <h2>Elige la consulta más cómoda para ti</h2>
         </div>
         <div class="locations-grid">
-          <article class="location-card">
+          <article class="location-card location-card-padded">
             <span class="eyebrow">Consulta Principal</span>
             <h3>Playa de Gandía</h3>
             <p><strong>Dirección:</strong> Carrer Armada Espanyola, 2, 46730 Gandía, Valencia</p>
-            <p><strong>Horario:</strong> Lunes y miércoles de 10:00 a 13:00 | Martes y jueves de 17:00 a 20:00</p>
+            <div class="loc-hours-list">
+              <strong>Horario de Playa de Gandía</strong>
+              Lunes y miércoles: 10:00 a 13:00<br>
+              Martes y jueves: 17:00 a 20:00
+            </div>
             <p><strong>Teléfono y WhatsApp:</strong> <a href="tel:+34657098100" style="font-weight:700;color:var(--forest);">+34 657 098 100</a></p>
           </article>
-          <article class="location-card">
+          <article class="location-card location-card-padded">
             <span class="eyebrow">Atención en Oliva</span>
             <h3>Consulta en Oliva</h3>
             <p><strong>Dirección:</strong> Pg. de Gregori Maians, 36, 46780 Oliva, Valencia</p>
-            <p><strong>Horario:</strong> Martes y sábado de 10:00 a 13:00 | Miércoles de 17:00 a 20:00</p>
+            <div class="loc-hours-list">
+              <strong>Horario de Oliva</strong>
+              Martes y sábado: 10:00 a 13:00<br>
+              Miércoles: 17:00 a 20:00
+            </div>
             <p style="font-size:14px;color:var(--ink-muted);">En Oliva, el Quiropráctico Gohar usa este espacio para atender a sus pacientes. Teléfono principal: <a href="tel:+34657098100" style="font-weight:700;color:var(--forest);">+34 657 098 100</a>.</p>
           </article>
         </div>
@@ -145,7 +200,17 @@
                 <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
                 <span class="review-badge">Reseña de Paciente</span>
               </div>
-              <blockquote style="margin-top:16px;">“Excelentes resultados. El Quiropráctico Muhammed ha conseguido que vuelva a caminar y a dormir con menos de dos meses de terapia. Había tratado con los mejores fisio y traumatólogos de Valencia sin ningún resultado.”</blockquote>
+              <blockquote style="margin-top:16px;">“Llevo un tiempo viedo al Dr. Muhammed. Me ha estado tratando la espalda. Él y el personal adoptan un enfoque holístico en sus evaluaciones y tratamientos. Me siento mucho mejor. ¡El Dr. Mo hace milagros! ¡Lo recomiendo su tratamiento!”</blockquote>
+            </div>
+            <div class="review-author">BM Allan</div>
+          </article>
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                <span class="review-badge">Reseña de Paciente</span>
+              </div>
+              <blockquote style="margin-top:16px;">“Excelentes resultados. El Dr. Muhammed ha conseguido que vuelva a caminar y a dormir con menos de dos meses de terapia. Había tratado con los mejores Físio y traumatologos de Valencia sin ningún resultado.”</blockquote>
             </div>
             <div class="review-author">LL. Garcia</div>
           </article>
@@ -155,7 +220,7 @@
                 <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
                 <span class="review-badge">Reseña de Paciente</span>
               </div>
-              <blockquote style="margin-top:16px;">“Llevaba un par de años con dolores de espalda que no me permitían dormir en la cama más de 3 horas seguidas, y me pasaba media noche durmiendo en el sofá. El Quiropráctico Muhammed es un gran profesional, me ha ayudado a eliminar mis dolores de espalda y tener mejor calidad de vida. ¡Gracias!”</blockquote>
+              <blockquote style="margin-top:16px;">“El Quiropráctico Muhammed es un gran profesional, él me ha ayudado a elimiar mis dolores de espalda y tener mejor calidad de vida. ¡Gracias!”</blockquote>
             </div>
             <div class="review-author">Patricia R. D.</div>
           </article>
@@ -165,7 +230,7 @@
                 <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
                 <span class="review-badge">Reseña de Paciente</span>
               </div>
-              <blockquote style="margin-top:16px;">“Empecé a ir con mi marido que tenía problemas de espalda, siempre pensé que mi columna estaba bien y lo único que tenía eran unos dolores de cabeza infernales. Me decidí a probar las sesiones de quiropráctica y me ayudaron un montón. El Quiropráctico Muhammed Gohar es muy profesional.”</blockquote>
+              <blockquote style="margin-top:16px;">“El Quiropráctico Muhammed Gohar es muy profesional igual como todos de allí. Hasta la alergia de polen que tenía ha desaparecido. Yo i mi marido estamos muy contentos con sus servicios y seguiremos ir!”</blockquote>
             </div>
             <div class="review-author">Rodica S.</div>
           </article>
@@ -179,7 +244,7 @@
         <div class="footer-brand">
           <img src="../assets/logo-wordmark-light.png" alt="Precisión Quiropráctica" style="height:36px;width:auto;">
           <p>Quiropráctica de precisión basada en la Técnica Gonstead en Playa de Gandía y Oliva, Valencia.</p>
-          <img src="../assets/white-trusted-badge.webp" alt="Quiropráctico Gonstead mejor valorado" class="footer-trusted">
+          <img src="../assets/white-trusted-badge.webp" alt="Top Rated Gonstead Chiropractor" class="footer-trusted">
         </div>
 
         <div class="footer-col">
@@ -198,10 +263,20 @@
         <div class="footer-col">
           <h3>Consultas y Horarios</h3>
           <ul>
-            <li><a href="../contact-us/"><strong>Playa de Gandía:</strong> Carrer Armada Espanyola, 2, 46730</a></li>
-            <li>L y X: 10:00 a 13:00 | M y J: 17:00 a 20:00</li>
-            <li><a href="../quiropractico-oliva/"><strong>Oliva:</strong> Pg. de Gregori Maians, 36, 46780</a></li>
-            <li>M y S: 10:00 a 13:00 | X: 17:00 a 20:00</li>
+            <li class="footer-loc-item">
+              <a href="../contact-us/" class="footer-loc-link"><strong>Playa de Gandía</strong>Carrer Armada Espanyola, 2, 46730 Gandía</a>
+              <div class="footer-hours-lines">
+                <span>Lunes y miércoles: 10:00 a 13:00</span>
+                <span>Martes y jueves: 17:00 a 20:00</span>
+              </div>
+            </li>
+            <li class="footer-loc-item">
+              <a href="../quiropractico-oliva/" class="footer-loc-link"><strong>Oliva</strong>Pg. de Gregori Maians, 36, 46780 Oliva</a>
+              <div class="footer-hours-lines">
+                <span>Martes y sábado: 10:00 a 13:00</span>
+                <span>Miércoles: 17:00 a 20:00</span>
+              </div>
+            </li>
             <li><a href="../office-tour/">Galería de las consultas</a></li>
           </ul>
         </div>
@@ -229,7 +304,7 @@
 
       <div class="footer-bottom">
         <span>© 2026 Precisión Quiropráctica. Gandía y Oliva, Valencia.</span>
-        <span class="concept-credit">Concepto por Local Ember</span>
+        <span class="footer-credit">Copyright © 2026 <a href="https://www.growgonstead.com/" target="_blank" rel="noopener">Grow Gonstead</a>. All Rights Reserved.</span>
       </div>
     </div>
   </footer>
@@ -248,6 +323,24 @@
       btn.addEventListener("click", function () {
         var open = drawer.classList.toggle("open");
         btn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      document.addEventListener("keydown", function (e) {
+        if ((e.key === "Escape" || e.key === "Esc") && drawer.classList.contains("open")) {
+          drawer.classList.remove("open");
+          btn.setAttribute("aria-expanded", "false");
+          btn.focus();
+        }
+      });
+    })();
+    (function () {
+      var form = document.getElementById("cita-form");
+      if (!form) return;
+      form.addEventListener("submit", function (ev) {
+        var hp = form.querySelector("[name=website_url]");
+        ev.preventDefault();
+        if (hp && hp.value) return;
+        var note = document.getElementById("form-preview-note");
+        if (note) note.hidden = false;
       });
     })();
   </script>

@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Chiropractor", "@id": "https://www.precisionquiropractica.es/#clinic", "name": "Precisión Quiropráctica", "url": "https://www.precisionquiropractica.es/", "telephone": "+34657098100", "email": "dcmg@precisionquiropractica.es", "priceRange": "70 €", "areaServed": ["Playa de Gandía", "Gandía", "Oliva", "La Safor", "Valencia"], "address": {"@type": "PostalAddress", "streetAddress": "Carrer Armada Espanyola, 2", "addressLocality": "Gandía", "addressRegion": "Valencia", "postalCode": "46730", "addressCountry": "ES"}, "sameAs": ["https://www.instagram.com/quiroconmo/", "https://www.facebook.com/profile.php?id=61551040238996"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Prefiere Gandia?", "acceptedAnswer": {"@type": "Answer", "text": "También atendemos en Carrer Armada Espanyola, 2, Gandia. Ver la clínica de Gandia · Contacto Pedir cita en Oliva"}}, {"@type": "Question", "name": "¿Cómo evalúa el método Gonstead los casos de atención quiropráctica gonstead en Oliva?", "acceptedAnswer": {"@type": "Answer", "text": "El Quiropráctico Gohar sigue los cinco componentes del método Gonstead: historia de salud detallada, visualización postural, instrumentación con Nervoscope, palpación estática y en movimiento, y valoración de radiografías cuando es necesario, para localizar con precisión qué segmento vertebral requiere atención."}}, {"@type": "Question", "name": "¿Qué incluye la primera visita de 70 € para valorar atención quiropráctica gonstead?", "acceptedAnswer": {"@type": "Answer", "text": "La primera visita tiene un precio de 70 € e incluye la historia completa de salud, el análisis postural, la evaluación específica según el método Gonstead y el estudio completo de la columna vertebral. Al finalizar, el Quiropráctico Gohar explica sus hallazgos con claridad."}}, {"@type": "Question", "name": "¿Son seguros y suaves los ajustes de la Técnica Gonstead?", "acceptedAnswer": {"@type": "Answer", "text": "Los ajustes Gonstead se realizan con las manos y se dirigen únicamente al segmento que muestra interferencia mecánica o nerviosa, evitando manipulaciones innecesarias. Cada procedimiento se adapta a la edad, la sensibilidad y la condición de cada persona."}}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Chiropractor", "@id": "https://www.precisionquiropractica.es/#clinic", "name": "Precisión Quiropráctica", "url": "https://www.precisionquiropractica.es/", "telephone": "+34657098100", "email": "dcmg@precisionquiropractica.es", "priceRange": "70 €", "areaServed": ["Playa de Gandía", "Gandía", "Oliva", "La Safor", "Valencia"], "address": {"@type": "PostalAddress", "streetAddress": "Carrer Armada Espanyola, 2", "addressLocality": "Gandía", "addressRegion": "Valencia", "postalCode": "46730", "addressCountry": "ES"}, "sameAs": ["https://www.instagram.com/quiroconmo/", "https://www.facebook.com/profile.php?id=61551040238996"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Prefiere Gandía?", "acceptedAnswer": {"@type": "Answer", "text": "También atendemos en Carrer Armada Espanyola, 2, Gandía. Puedes ver la clínica de Gandía, ir a nuestra página de contacto o pedir tu primera visita."}}, {"@type": "Question", "name": "¿Cómo evalúa el método Gonstead los casos de atención quiropráctica Gonstead en Oliva?", "acceptedAnswer": {"@type": "Answer", "text": "El Quiropráctico Gohar sigue los cinco componentes del método Gonstead: historia de salud detallada, visualización postural, instrumentación con Nervoscopio, palpación estática y en movimiento, y valoración de radiografías cuando es necesario, para localizar con precisión qué segmento vertebral requiere atención."}}, {"@type": "Question", "name": "¿Qué incluye la primera visita de 70 € para valorar atención quiropráctica Gonstead?", "acceptedAnswer": {"@type": "Answer", "text": "La primera visita tiene un precio de 70 € e incluye la historia completa de salud, el análisis postural, la evaluación específica según el método Gonstead y el estudio completo de la columna vertebral. Al finalizar, el Quiropráctico Gohar explica sus hallazgos con claridad."}}, {"@type": "Question", "name": "¿Son seguros y suaves los ajustes de la Técnica Gonstead?", "acceptedAnswer": {"@type": "Answer", "text": "Los ajustes Gonstead se realizan con las manos y se dirigen únicamente al segmento que muestra interferencia mecánica o nerviosa, evitando manipulaciones innecesarias. Cada procedimiento se adapta a la edad, la sensibilidad y la condición de cada persona."}}]}]}</script>
 </head>
 <body>
   <div class="topbar">
@@ -52,6 +52,15 @@
             <a href="../wellness-care/">Bienestar natural</a>
           </div>
         </div>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-haspopup="true">Tu visita <span aria-hidden="true">▾</span></button>
+          <div class="nav-dropdown-menu">
+            <a href="../first-visit/">Primera visita (70 €)</a>
+            <a href="../second-visit/">Segunda visita</a>
+            <a href="../follow-up-visit/">Visitas de seguimiento</a>
+            <a href="../special/">Oferta pacientes nuevos</a>
+          </div>
+        </div>
         <a href="../who-we-are/">Quiropráctico</a>
         <a href="../quiropractico-oliva/" class="active">Oliva</a>
         <a href="../contact-us/">Contacto</a>
@@ -66,7 +75,11 @@
     <div class="mobile-drawer" id="mobileDrawer">
       <a href="../">Inicio</a>
       <a href="../gonstead-system/">Método Gonstead (5 Componentes)</a>
-      <a href="../first-visit/">Primera Visita (70 €)</a>
+      <div class="drawer-group-label">Tu visita</div>
+      <a href="../first-visit/" class="drawer-sub">Primera Visita (70 €)</a>
+      <a href="../second-visit/" class="drawer-sub">Segunda Visita</a>
+      <a href="../follow-up-visit/" class="drawer-sub">Visitas de Seguimiento</a>
+      <a href="../special/" class="drawer-sub">Oferta Pacientes Nuevos</a>
       <a href="../back-pain/">Dolor de Espalda</a>
       <a href="../sciatica/">Ciática y Discos</a>
       <a href="../who-we-are/">Quiropráctico Gohar</a>
@@ -85,8 +98,8 @@
         </nav>
         <div class="inner-hero-grid">
           <div>
-            <span class="eyebrow eyebrow-light">Consulta en Oliva, Valencia</span>
-            <h1>Quiropráctico en Oliva: Precisión Quiropráctica</h1>
+            <h1 class="hero-local-h1 hero-local-h1-light">Quiropráctica en Oliva</h1>
+            <h2 class="inner-hero-display">Quiropráctico en Oliva: Precisión Quiropráctica</h2>
             <p class="lead">El Quiropráctico Gohar atiende en Oliva con la Técnica Gonstead, el mismo análisis específico que aplica en Playa de Gandía. En Oliva, el Quiropráctico Gohar usa este espacio para atender a sus pacientes.</p>
             <div class="hero-actions">
               <a href="tel:+34657098100" class="btn btn-gold">Llamar: +34 657 098 100</a>
@@ -103,9 +116,9 @@
     <section class="section">
       <div class="container clinical-layout">
         <article class="prose-clinical">
-          <p>El Quiropráctico Gohar atiende en Oliva con la Técnica Gonstead, el mismo método que aplica en nuestra clínica de Gandia. Primero escuchamos, después analizamos su columna y le proponemos un plan de atención claro.</p>
+          <p>El Quiropráctico Gohar atiende en Oliva con la Técnica Gonstead, el mismo método que aplica en nuestra clínica de Gandía. Primero escuchamos, después analizamos su columna y le proponemos un plan de atención claro.</p>
 <h2>Consulta de Oliva: dirección y horario</h2>
-<p>Dirección: Pg. de Gregori Maians, 36, 46780 Oliva, Valencia Teléfono: 657 098 100 Horario: Martes y sábado: 10:00, 13:00 Miércoles: 17:00, 20:00</p>
+<p>Dirección: Pg. de Gregori Maians, 36, 46780 Oliva, Valencia Teléfono: 657 098 100 Horario: Martes y sábado: 10:00 a 13:00 Miércoles: 17:00 a 20:00</p>
 <h3>Cómo llegar</h3>
 <p>Ruta en Google Maps desde su ubicación hasta la consulta.</p>
 <p>Pg. de Gregori Maians, 36, 46780 Oliva, Valencia</p>
@@ -125,8 +138,6 @@
 <h3>Ciática</h3>
 <h3>Lesión de disco</h3>
 <h3>Bienestar</h3>
-<h2>Lo que dicen nuestros pacientes</h2>
-<p>Opiniones de pacientes de Precisión Quiropráctica, publicadas en la web actual. No indican la sede.</p>
           <div style="margin-top:28px;">
             <figure class="gallery-card">
               <img src="../assets/sala-tratamiento-oliva.webp" alt="Sala de tratamiento utilizada por el Quiropráctico Gohar en Oliva">
@@ -162,33 +173,74 @@
         <div class="conditions-grid">
           <article class="condition-card">
             <h3>Dolor de espalda en Oliva</h3>
-            <p>Evaluación específica con Técnica Gonstead para dolor de espalda en oliva en nuestra consulta de Oliva.</p>
+            <p>Evaluación específica con Técnica Gonstead para dolor de espalda en nuestra consulta de Oliva.</p>
             <a href="../quiropractico-oliva/dolor-de-espalda/" class="blog-card-link">Ver información completa →</a>
           </article>
           <article class="condition-card">
             <h3>Dolor de cuello en Oliva</h3>
-            <p>Evaluación específica con Técnica Gonstead para dolor de cuello en oliva en nuestra consulta de Oliva.</p>
+            <p>Evaluación específica con Técnica Gonstead para dolor de cuello en nuestra consulta de Oliva.</p>
             <a href="../quiropractico-oliva/dolor-de-cuello/" class="blog-card-link">Ver información completa →</a>
           </article>
           <article class="condition-card">
             <h3>Dolores de cabeza en Oliva</h3>
-            <p>Evaluación específica con Técnica Gonstead para dolores de cabeza en oliva en nuestra consulta de Oliva.</p>
+            <p>Evaluación específica con Técnica Gonstead para dolores de cabeza en nuestra consulta de Oliva.</p>
             <a href="../quiropractico-oliva/dolores-de-cabeza/" class="blog-card-link">Ver información completa →</a>
           </article>
           <article class="condition-card">
             <h3>Ciática en Oliva</h3>
-            <p>Evaluación específica con Técnica Gonstead para ciática en oliva en nuestra consulta de Oliva.</p>
+            <p>Evaluación específica con Técnica Gonstead para ciática en nuestra consulta de Oliva.</p>
             <a href="../quiropractico-oliva/ciatica/" class="blog-card-link">Ver información completa →</a>
           </article>
           <article class="condition-card">
             <h3>Lesión de disco en Oliva</h3>
-            <p>Evaluación específica con Técnica Gonstead para lesión de disco en oliva en nuestra consulta de Oliva.</p>
+            <p>Evaluación específica con Técnica Gonstead para lesión de disco en nuestra consulta de Oliva.</p>
             <a href="../quiropractico-oliva/lesion-de-disco/" class="blog-card-link">Ver información completa →</a>
           </article>
           <article class="condition-card">
             <h3>Bienestar en Oliva</h3>
-            <p>Evaluación específica con Técnica Gonstead para bienestar en oliva en nuestra consulta de Oliva.</p>
+            <p>Evaluación específica con Técnica Gonstead para bienestar en nuestra consulta de Oliva.</p>
             <a href="../quiropractico-oliva/bienestar/" class="blog-card-link">Ver información completa →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <span class="eyebrow">Testimonios Reales</span>
+          <h2>Lo que dicen nuestros pacientes</h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                <span class="review-badge">Reseña de Paciente</span>
+              </div>
+              <blockquote style="margin-top:16px;">“Excelentes resultados. El Quiropráctico Muhammed ha conseguido que vuelva a caminar y a dormir con menos de dos meses de terapia.”</blockquote>
+            </div>
+            <div class="review-author">LL. Garcia</div>
+          </article>
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                <span class="review-badge">Reseña de Paciente</span>
+              </div>
+              <blockquote style="margin-top:16px;">“Llevaba un par de años con dolores de espalda que no me permitián dormir en la cama más de 3 horas seguidas... El Quiropráctico Muhammed es un gran profesional.”</blockquote>
+            </div>
+            <div class="review-author">Patricia R. D.</div>
+          </article>
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                <span class="review-badge">Reseña de Paciente</span>
+              </div>
+              <blockquote style="margin-top:16px;">“Estory encantada de estar atendida por el Quiropráctico Gohar. Está siendo una experiencia muy positiva para mí.”</blockquote>
+            </div>
+            <div class="review-author">Anabel F.</div>
           </article>
         </div>
       </div>
@@ -201,15 +253,15 @@
         </div>
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>¿Prefiere Gandia?</summary>
-            <div class="faq-body"><p>También atendemos en Carrer Armada Espanyola, 2, Gandia. Ver la clínica de Gandia · Contacto Pedir cita en Oliva</p></div>
+            <summary>¿Prefiere Gandía?</summary>
+            <div class="faq-body"><p>También atendemos en Carrer Armada Espanyola, 2, Gandía.</p><p><a href="../">Ver la clínica de Gandía</a> · <a href="../contact-us/">Contacto</a> · <a href="../special/">Pedir cita en Oliva</a></p></div>
           </details>
           <details class="faq-item">
-            <summary>¿Cómo evalúa el método Gonstead los casos de atención quiropráctica gonstead en Oliva?</summary>
-            <div class="faq-body"><p>El Quiropráctico Gohar sigue los cinco componentes del método Gonstead: historia de salud detallada, visualización postural, instrumentación con Nervoscope, palpación estática y en movimiento, y valoración de radiografías cuando es necesario, para localizar con precisión qué segmento vertebral requiere atención.</p></div>
+            <summary>¿Cómo evalúa el método Gonstead los casos de atención quiropráctica Gonstead en Oliva?</summary>
+            <div class="faq-body"><p>El Quiropráctico Gohar sigue los cinco componentes del método Gonstead: historia de salud detallada, visualización postural, instrumentación con Nervoscopio, palpación estática y en movimiento, y valoración de radiografías cuando es necesario, para localizar con precisión qué segmento vertebral requiere atención.</p></div>
           </details>
           <details class="faq-item">
-            <summary>¿Qué incluye la primera visita de 70 € para valorar atención quiropráctica gonstead?</summary>
+            <summary>¿Qué incluye la primera visita de 70 € para valorar atención quiropráctica Gonstead?</summary>
             <div class="faq-body"><p>La primera visita tiene un precio de 70 € e incluye la historia completa de salud, el análisis postural, la evaluación específica según el método Gonstead y el estudio completo de la columna vertebral. Al finalizar, el Quiropráctico Gohar explica sus hallazgos con claridad.</p></div>
           </details>
           <details class="faq-item">
@@ -241,7 +293,7 @@
         <div class="footer-brand">
           <img src="../assets/logo-wordmark-light.png" alt="Precisión Quiropráctica" style="height:36px;width:auto;">
           <p>Quiropráctica de precisión basada en la Técnica Gonstead en Playa de Gandía y Oliva, Valencia.</p>
-          <img src="../assets/white-trusted-badge.webp" alt="Quiropráctico Gonstead mejor valorado" class="footer-trusted">
+          <img src="../assets/white-trusted-badge.webp" alt="Top Rated Gonstead Chiropractor" class="footer-trusted">
         </div>
 
         <div class="footer-col">
@@ -260,10 +312,20 @@
         <div class="footer-col">
           <h3>Consultas y Horarios</h3>
           <ul>
-            <li><a href="../contact-us/"><strong>Playa de Gandía:</strong> Carrer Armada Espanyola, 2, 46730</a></li>
-            <li>L y X: 10:00 a 13:00 | M y J: 17:00 a 20:00</li>
-            <li><a href="../quiropractico-oliva/"><strong>Oliva:</strong> Pg. de Gregori Maians, 36, 46780</a></li>
-            <li>M y S: 10:00 a 13:00 | X: 17:00 a 20:00</li>
+            <li class="footer-loc-item">
+              <a href="../contact-us/" class="footer-loc-link"><strong>Playa de Gandía</strong>Carrer Armada Espanyola, 2, 46730 Gandía</a>
+              <div class="footer-hours-lines">
+                <span>Lunes y miércoles: 10:00 a 13:00</span>
+                <span>Martes y jueves: 17:00 a 20:00</span>
+              </div>
+            </li>
+            <li class="footer-loc-item">
+              <a href="../quiropractico-oliva/" class="footer-loc-link"><strong>Oliva</strong>Pg. de Gregori Maians, 36, 46780 Oliva</a>
+              <div class="footer-hours-lines">
+                <span>Martes y sábado: 10:00 a 13:00</span>
+                <span>Miércoles: 17:00 a 20:00</span>
+              </div>
+            </li>
             <li><a href="../office-tour/">Galería de las consultas</a></li>
           </ul>
         </div>
@@ -291,7 +353,7 @@
 
       <div class="footer-bottom">
         <span>© 2026 Precisión Quiropráctica. Gandía y Oliva, Valencia.</span>
-        <span class="concept-credit">Concepto por Local Ember</span>
+        <span class="footer-credit">Copyright © 2026 <a href="https://www.growgonstead.com/" target="_blank" rel="noopener">Grow Gonstead</a>. All Rights Reserved.</span>
       </div>
     </div>
   </footer>
@@ -310,6 +372,13 @@
       btn.addEventListener("click", function () {
         var open = drawer.classList.toggle("open");
         btn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      document.addEventListener("keydown", function (e) {
+        if ((e.key === "Escape" || e.key === "Esc") && drawer.classList.contains("open")) {
+          drawer.classList.remove("open");
+          btn.setAttribute("aria-expanded", "false");
+          btn.focus();
+        }
       });
     })();
   </script>
