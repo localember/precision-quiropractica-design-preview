@@ -244,6 +244,40 @@
         }
       });
     })();
+    (function () {
+      var dds = document.querySelectorAll(".nav-dropdown");
+      dds.forEach(function (dd) {
+        var trig = dd.querySelector(".nav-dropdown-trigger");
+        if (!trig) return;
+        trig.setAttribute("aria-expanded", "false");
+        var sync = function () {
+          var open = !dd.classList.contains("is-closed") && (dd.matches(":hover") || dd.matches(":focus-within"));
+          trig.setAttribute("aria-expanded", open ? "true" : "false");
+        };
+        dd.addEventListener("mouseenter", function () { dd.classList.remove("is-closed"); sync(); });
+        dd.addEventListener("mouseleave", function () { dd.classList.remove("is-closed"); setTimeout(sync, 0); });
+        dd.addEventListener("focusin", function (e) { if (e.target !== trig) dd.classList.remove("is-closed"); sync(); });
+        dd.addEventListener("focusout", function () { setTimeout(function () { if (!dd.matches(":focus-within")) dd.classList.remove("is-closed"); sync(); }, 0); });
+        trig.addEventListener("click", function () { dd.classList.remove("is-closed"); sync(); });
+        dd.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" || e.key === "Esc") {
+            dd.classList.add("is-closed");
+            trig.focus();
+            sync();
+          }
+        });
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key !== "Escape" && e.key !== "Esc") return;
+        dds.forEach(function (dd) {
+          if (dd.matches(":hover") && !dd.contains(document.activeElement)) {
+            dd.classList.add("is-closed");
+            var t = dd.querySelector(".nav-dropdown-trigger");
+            if (t) t.setAttribute("aria-expanded", "false");
+          }
+        });
+      });
+    })();
   </script>
 </body>
 </html>

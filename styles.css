@@ -2330,3 +2330,21 @@ h1,
   color: var(--forest); padding: 6px 12px 8px; border-bottom: 1px solid var(--limestone); margin-bottom: 4px;
 }
 .nav-dropdown-menu.mega a { padding: 6px 12px; justify-content: flex-start; text-align: left; }
+
+/* r4: header fits 1000 to 1200 with no sideways scroll; switch to menu toggle below 1060 */
+@media (max-width: 1199px) {
+  .header-inner { gap: 14px; }
+  .main-nav { gap: 6px; }
+  .main-nav a, .nav-dropdown-trigger { font-size: 13.5px; }
+  .header-actions .btn { padding: 12px 18px; font-size: 13.5px; }
+}
+@media (max-width: 1059px) {
+  .main-nav, .header-actions { display: none; }
+  .mobile-toggle { display: inline-flex; }
+}
+/* r4: Escape closes desktop dropdowns even while the trigger keeps focus */
+.nav-dropdown.is-closed .nav-dropdown-menu { display: none !important; }
+/* r4: keep top info bar text off the screen edges where the container meets the viewport */
+@media (max-width: 1259px) {
+  .topbar-inner { padding: 6px 28px; }
+}
